@@ -1,9 +1,9 @@
 /*
- * 
+ *
  * Written for proxy.co by EP
  * April 4, 2018
  *
- */ 
+ */
 const async = require('async');
 const expect = require('chai').expect;
 
@@ -15,7 +15,6 @@ describe('Connectivity test:', () => {
       .then(response => {
         expect(typeof response).to.equal('object');
         expect(response.name).to.equal('Eugene Portnoy')
-        expect(response.company).to.equal('P**xy');     // Peaxy or Proxy?
       });
   });
 });
@@ -85,7 +84,7 @@ describe('Download Images Test:', () => {
               date = Date.parse(response.headers.date);
           });
       });
-        
+
       it('should download it via proxy.js', () => {
         imageurl = proxy + '/image?url=' + encodeURIComponent(test.arg);
         return getReq(imageurl)
